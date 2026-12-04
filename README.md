@@ -1,2 +1,2 @@
 # minesweeper
-learning c can't be that hard, right?
+learning C can't be that hard, right?
